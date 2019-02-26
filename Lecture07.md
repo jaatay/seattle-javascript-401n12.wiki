@@ -16,5 +16,7 @@
 
 - using JSDoc
 
+- concept of currying
+
 
 
