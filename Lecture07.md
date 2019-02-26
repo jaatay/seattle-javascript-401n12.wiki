@@ -16,7 +16,7 @@
 
 - using JSDoc
 
-- concept of currying
+- concept of currying: a function that returns another function.
 
 
 
