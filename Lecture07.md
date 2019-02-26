@@ -1,9 +1,9 @@
 - review Kth from end solutions
 - Big O - ignore input space for space consideration
--Intro to Big Theta
--Intro to middleware functions
--writing code that happens before .get/CRUD functions
--3 different types of middleware: 
+- Intro to Big Theta
+- Intro to middleware functions
+- writing code that happens before .get/CRUD functions
+- 3 different types of middleware: 
 + globals - applied to every route. called before middleware function
 + route-specific - define which route will use middleware function
 + error - exception handling
