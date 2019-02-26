@@ -22,4 +22,6 @@
 
 - shallow copy concept
 
+- unit testing vs integration testing: unit testing involves fake version, integration uses live
+
 
