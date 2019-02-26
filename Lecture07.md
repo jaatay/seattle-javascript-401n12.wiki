@@ -8,11 +8,13 @@
 +route-specific - define which route will use middleware function
 +error - exception handling
 
--normal route = (request, response) => {}
+- normal route = (request, response) => {}
 
--express route = (request, response, next) => {}
+- express route = (request, response, next) => {}
 
--npm i express
+- npm i express
+
+- using JSDoc
 
 
 
