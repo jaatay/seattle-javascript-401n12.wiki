@@ -18,5 +18,8 @@
 
 - concept of currying: a function that returns another function.
 
+- testing API code: uses superagent to test API without needing API running.
+
+- shallow copy concept
 
 
