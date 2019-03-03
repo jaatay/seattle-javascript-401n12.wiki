@@ -1,0 +1,6 @@
+Node event emitters and event driven programming is essentially like vanilla event handling that we learned through 201, which primarily involved DOM manipulation. Event Driven Programming can be used in node as well, which, in combination with other things we've learned, such as OOP and middleware, allows us to control the flow of events (and even reverse them!). The main application of this, aside from being able to manage events, is the ability to control things like memory leak, by deactivating events once they've accomplished their purpose.
+
+OOP + Event Driven Programming combination:
+
+The Object Oriented approach promotes the idea that all behavior of an individual unit (or object) be handled from code within that unit. Using this approach, applications are built with many different units that all speak to and interact with each other...by registering event listeners we can actually reverse the flow of communication between our objects. Rather than on object needing to reach inside another object to trigger a function, our objects can just emit events and whichever objects are listening to those event will process it in the way they have been told to. The source of an objects behavior is now entirely contained within itself, rather than needing to be accessed by external objects.
+
