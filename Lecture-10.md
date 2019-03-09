@@ -1,5 +1,7 @@
 +Stacks/Queues
 - for memory, return statements remove elements from a stack.
+- Stacks: Last in, first out
+- Queue: First in, first out
 
 +Recursion
 - Basic definition: when a function calls itself.
