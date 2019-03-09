@@ -1,0 +1,5 @@
+A stack functions like a can of pringles. It has a bottom, and you can put more pringles in, but must take them out from the top (no cheating!). Functionally, a stack is a data structure similar to a linked list, except its easier to think of it vertically. The head is the top, the tail is the bottom. The method of traversal largely stays the same, except in order to return a value all the values starting from the top have to be "popped" off, and "pushed" on to add new values.
+
+The principle a stack operates on is first in, last out, in the sense that as elements get added, the stack becomes larger, and returning an element deeper in the stack requires more pops.
+
+A queue can be thought of like a line at the DMV. It operates principally as first in, first out. So elements are added via an "enqueue" to the back of the line, and taken out of the queue via a "dequeue," which starts at the earliest element.This ensures that the elements added earliest are dealt with earliest, in contrast to a stack, where the first added elements are operated on last.
