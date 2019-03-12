@@ -8,7 +8,7 @@
 
 + Intro to crypto algorithms
 
-- Input -> transformations with secret key -> transformed value
+ - Input -> transformations with secret key -> transformed value
 
 + Token 
 
